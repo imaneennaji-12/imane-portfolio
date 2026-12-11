@@ -122,5 +122,16 @@ documentation and problem solving.
   />
 </p>
 
+<h2 align="center">🐍 Contribution Activity</h2>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/imaneennaji-12/imaneennaji-12/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</p>
+
+
 
 
