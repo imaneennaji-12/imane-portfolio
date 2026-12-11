@@ -1,44 +1,34 @@
-# Imane Ennaji
 
-🎓 Étudiante en 1ere année cycle d'ingénieure – Génie Informatique & IA à ENISA Safi  
-💻 Passionnée par le développement web, mobile et les modèles d’IA  
+## ⚡ Engineering Interests
 
----
+### 💻 Software Engineering & Development
+![Python](https://img.shields.io/badge/Python-Used-16A34A?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-Used-16A34A?style=flat-square&logo=openjdk&logoColor=white)
+![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-Used-16A34A?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Used-16A34A?style=flat-square&logo=javascript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Used-16A34A?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-Used-16A34A?style=flat-square&logo=git&logoColor=white)
 
-## 🎯 Parcours Académique
+### ☁️ Cloud & DevOps
+![Linux](https://img.shields.io/badge/Linux-Used-16A34A?style=flat-square&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Used-16A34A?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Exploring-2563EB?style=flat-square&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-Exploring-2563EB?style=flat-square&logo=amazonaws&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-Exploring-2563EB?style=flat-square&logo=kubernetes&logoColor=white)
 
-- **Baccalauréat** – Sciences Physiques  
-- **FST Marrakech** – Filière MIPC (Math, Info, Physique, Chimie) – 1 an  
-- **EST Essaouira** – DUT en Génie Informatique – Mention Très Bien  
-- **ENSA Safi** – Étudiante ingénieure en 1ème année Génie Informatique & IA  
+### 🤖 AI & Machine Learning Engineering
+![NumPy](https://img.shields.io/badge/NumPy-Used-16A34A?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Used-16A34A?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Used-16A34A?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-Exploring-2563EB?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-Exploring-2563EB?style=flat-square&logo=tensorflow&logoColor=white)
+![LLMs & RAG](https://img.shields.io/badge/LLMs_&_RAG-Exploring-2563EB?style=flat-square)
 
----
+### 🌍 Professional & International Skills
+- Technical Communication
+- Teamwork & Collaboration
+- Technical Documentation
+- Problem Solving
+- English for Engineering
 
-## 💻 Compétences Techniques
-
-- **Langages** : C, C++, Java, PHP, Python  
-- **Web & Mobile** : HTML, CSS, JS, React, Laravel, Flutter, Kotlin  
-- **Outils** : Git, GitHub, VS Code ,linux
-
----
-
-📂 Projets 
-
-Stage 1 – Application Web pour agence de publicité
-Développement d’une application web utilisant PHP, JavaScript, HTML, CSS et MySQL pour gérer les services et clients de l’agence.
-
-Stage 2 – Site E-commerce
-Conception et développement d’un site e-commerce avec React et Node.js, intégration d’un système de gestion des produits et des commandes.
-
-Projet de Fin d’Études (PFE) – Application mobile touristique
-Développement d’une application mobile pour la ville d’Essaouira avec Flutter et Firebase, offrant des informations touristiques interactives et des recommandations locales.
-
----
-
-## 📫 Contact
-
-- Email : imaneennaji42@gmail.com 
-- LinkedIn : [Lien vers mon profil](https://www.linkedin.com/in/imane-ennaji-4520bb30b/)  
-
----
-
+**Badge legend:** 🟢 Used · 🔵 Exploring
