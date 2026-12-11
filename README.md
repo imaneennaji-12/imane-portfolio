@@ -34,3 +34,49 @@
   <img src="https://img.shields.io/badge/Cloud%20Technologies-0B1B2B?style=for-the-badge&logo=icloud&logoColor=00E6A0" />
   <img src="https://img.shields.io/badge/Artificial%20Intelligence-0B1B2B?style=for-the-badge&logo=OpenAI&logoColor=00E6A0" />
 </p>
+
+<h2 align="center">🚀 Engineering Interests</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">💻 Software Engineering</h3>
+<p align="center">
+Building software solutions, exploring programming
+and understanding software architecture.
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">☁️ Cloud & DevOps</h3>
+<p align="center">
+Exploring Linux, containerization,
+automation and cloud technologies.
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🧠 AI & Machine Learning</h3>
+<p align="center">
+Exploring data science, machine learning
+and intelligent applications.
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🌍 Professional Skills</h3>
+<p align="center">
+Technical communication, teamwork,
+documentation and problem solving.
+</p>
+
+</td>
+</tr>
+</table>
+
