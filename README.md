@@ -80,3 +80,30 @@ documentation and problem solving.
 </tr>
 </table>
 
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-0B1B2B?style=for-the-badge&logo=python&logoColor=00E6A0" />
+  <img src="https://img.shields.io/badge/Java-0B1B2B?style=for-the-badge&logo=openjdk&logoColor=00E6A0" />
+  <img src="https://img.shields.io/badge/C-0B1B2B?style=for-the-badge&logo=c&logoColor=00E6A0" />
+  <img src="https://img.shields.io/badge/C++-0B1B2B?style=for-the-badge&logo=cplusplus&logoColor=00E6A0" />
+  <img src="https://img.shields.io/badge/JavaScript-0B1B2B?style=for-the-badge&logo=javascript&logoColor=00E6A0" />
+  <img src="https://img.shields.io/badge/SQL-0B1B2B?style=for-the-badge&logo=postgresql&logoColor=00E6A0" />
+</p>
+
+<h3 align="center">Tools & Platforms</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-0B1B2B?style=for-the-badge&logo=git&logoColor=00E6A0" />
+  <img src="https://img.shields.io/badge/Linux-0B1B2B?style=for-the-badge&logo=linux&logoColor=00E6A0" />
+  <img src="https://img.shields.io/badge/Docker-0B1B2B?style=for-the-badge&logo=docker&logoColor=00E6A0" />
+</p>
+
+<h3 align="center">Data Science & Machine Learning</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-0B1B2B?style=for-the-badge&logo=numpy&logoColor=00E6A0" />
+  <img src="https://img.shields.io/badge/Pandas-0B1B2B?style=for-the-badge&logo=pandas&logoColor=00E6A0" />
+  <img src="https://img.shields.io/badge/Scikit--learn-0B1B2B?style=for-the-badge&logo=scikitlearn&logoColor=00E6A0" />
+</p>
+
+
