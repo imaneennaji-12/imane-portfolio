@@ -106,19 +106,21 @@ documentation and problem solving.
   <img src="https://img.shields.io/badge/Scikit--learn-0B1B2B?style=for-the-badge&logo=scikitlearn&logoColor=00E6A0" />
 </p>
 
+
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=imaneennaji-12&show_icons=true&theme=transparent&title_color=00E6A0&icon_color=00E6A0&text_color=C9D1D9&bg_color=0B1B2B&hide_border=true"
+    src="https://gitshine.com/api?username=imaneennaji-12&show_icons=true&theme=transparent&title_color=00E6A0&icon_color=00E6A0&text_color=C9D1D9&bg_color=0B1B2B&hide_border=true"
     height="180"
     alt="GitHub statistics"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=imaneennaji-12&layout=compact&theme=transparent&title_color=00E6A0&text_color=C9D1D9&bg_color=0B1B2B&hide_border=true"
+    src="https://gitshine.com/api/top-langs/?username=imaneennaji-12&layout=compact&theme=transparent&title_color=00E6A0&text_color=C9D1D9&bg_color=0B1B2B&hide_border=true"
     height="180"
     alt="Most used languages"
   />
 </p>
+
 
 
